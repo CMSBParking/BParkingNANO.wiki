@@ -1,0 +1,1 @@
+Various info about the Parking dataset and the related trigger paths can be found [here](https://docs.google.com/document/d/1x_gxARoK6jBc6d6m6DPggvzaftg8UQUOtF90wMTIy0g/edit?usp=sharing)
